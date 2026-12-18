@@ -12,7 +12,7 @@ I am a postdoctoral fellow at the University of Science and Technology of China 
 Building on my foundation in distributed storage, disaggregated memory, and request scheduling, my current research targets knowledge-grounded, multimodal compound AI workflows:
 - **Distributed Vector Search:** Curbing query amplification and load skew over large knowledge bases.
 - **LLM Workflow Serving:** SLO- and KV-aware scheduling across multi-stage reasoning calls.
-- **Multimodal Generation:** Compute- and memory-efficient training and serving for visual/speech DiTs.
+- **Multimodal Generation:** Compute- and memory-efficient training and inference for visual/speech DiTs.
 
 Looking ahead, I aim to unify retrieval, reasoning, and multimodal generation into a cohesive infrastructure under shared resources and end-to-end SLOs.
 
