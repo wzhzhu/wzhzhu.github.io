@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a postdoctoral fellow at the University of Science and Technology of China (USTC), where I received my Ph.D. in 2025 advised by Prof. [Yinlong Xu](https://cs.ustc.edu.cn/2020/0828/c23235a460084/page.htm) and Prof. [Yongkun Li](http://staff.ustc.edu.cn/~ykli/). I build scalable, resource-efficient systems for data-intensive and AI workloads, with work appearing in *OSDI*, *ATC*, *FAST*, *SIGMETRICS*, *ICDE*, and *ICS*.
+I am a postdoctoral fellow at the University of Science and Technology of China (USTC), where I received my Ph.D. in 2025 advised by Prof. [Yinlong Xu](https://cs.ustc.edu.cn/2020/0828/c23235a460084/page.htm) and Prof. [Yongkun Li](http://staff.ustc.edu.cn/~ykli/). I build scalable, resource-efficient systems for data-intensive and AI workloads, with work appearing in *OSDI*, *ATC*, *FAST*, *SIGMETRICS*, *ICDE*, *ICPP*, *ICS*, and *SRDS*.
 
 Building on my foundation in distributed storage, disaggregated memory, and request scheduling, my current research targets knowledge-grounded, multimodal compound AI workflows:
 - **Distributed Vector Search:** Curbing query amplification and load skew over large knowledge bases.
