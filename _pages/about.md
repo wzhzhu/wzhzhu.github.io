@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a postdoctoral fellow at the University of Science and Technology of China. I received my Ph.D. in 2025 under the supervision of Prof. [Yinlong Xu](https://cs.ustc.edu.cn/2020/0828/c23235a460084/page.htm) and Prof. [Yongkun Li](http://staff.ustc.edu.cn/~ykli/). My research focuses on building scalable and resource-efficient storage, memory, and data-serving systems for data-intensive computing and emerging AI workloads.
+I am a postdoctoral fellow at the University of Science and Technology of China (USTC), where I received my Ph.D. in 2025 under the supervision of Prof. [Yinlong Xu](https://cs.ustc.edu.cn/2020/0828/c23235a460084/page.htm) and Prof. [Yongkun Li](http://staff.ustc.edu.cn/~ykli/). My research builds scalable, resource-efficient systems for data-intensive computing and AI workloads, with work appearing in venues such as *OSDI*, *ATC*, *FAST*, *SIGMETRICS*, *ICDE*, and *ICS*. Building on my foundation in distributed storage, disaggregated memory, and request scheduling, I currently study the data-access, memory, and scheduling bottlenecks of knowledge-grounded, multimodal compound AI workflows. Specifically, my work spans distributed vector search, SLO-aware LLM workflow serving, and multimodal Diffusion Transformer (DiT) acceleration, with the long-term goal of unifying retrieval, reasoning, and visual/speech generation under shared resources and end-to-end SLOs.
 
 ## Publications
 
@@ -26,7 +26,7 @@ I am a postdoctoral fellow at the University of Science and Technology of China.
   Haoting Tang, <span style="text-decoration: underline; font-style: italic;">Wenzhe Zhu</span>&#42;, Qingyang Zhang, Jiakun Zhang, Junlin Jiang, Zaigui Zhang, Haijun Zhang, Yongkun Li, and Yinlong Xu.  
   *ACM International Conference on Supercomputing* (**ICS 2026**).
 
-- **Cooperative Scheduling Between CPU and Disk I/O for Load Balancing in Distributed Key-Value Stores.**  
+- **Mitigating Dual Load Imbalance via Dynamic Cooperative Scheduling in Distributed Key-Value Stores.**  
   Jiakun Zhang, Patrick P. C. Lee, <span style="text-decoration: underline; font-style: italic;">Wenzhe Zhu</span>, Yongkun Li, Shuyi Zhang, and Yinlong Xu.  
   *IEEE International Conference on Data Engineering* (**ICDE 2026**).
 
