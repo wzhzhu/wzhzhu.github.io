@@ -7,7 +7,14 @@ redirect_from:
   - /about.html
 ---
 
-I am a postdoctoral fellow at the University of Science and Technology of China (USTC), where I received my Ph.D. in 2025 under the supervision of Prof. [Yinlong Xu](https://cs.ustc.edu.cn/2020/0828/c23235a460084/page.htm) and Prof. [Yongkun Li](http://staff.ustc.edu.cn/~ykli/). My research builds scalable, resource-efficient systems for data-intensive computing and AI workloads, with work appearing in venues such as *OSDI*, *ATC*, *FAST*, *SIGMETRICS*, *ICDE*, and *ICS*. Building on my foundation in distributed storage, disaggregated memory, and request scheduling, I currently study the data-access, memory, and scheduling bottlenecks of knowledge-grounded, multimodal compound AI workflows. Specifically, my work spans distributed vector search, SLO-aware LLM workflow serving, and multimodal Diffusion Transformer (DiT) acceleration, with the long-term goal of unifying retrieval, reasoning, and visual/speech generation under shared resources and end-to-end SLOs.
+I am a postdoctoral fellow at the University of Science and Technology of China (USTC), where I received my Ph.D. in 2025 advised by Prof. [Yinlong Xu](https://cs.ustc.edu.cn/2020/0828/c23235a460084/page.htm) and Prof. [Yongkun Li](http://staff.ustc.edu.cn/~ykli/). I build scalable, resource-efficient systems for data-intensive and AI workloads, with work appearing in *OSDI*, *ATC*, *FAST*, *SIGMETRICS*, *ICDE*, and *ICS*.
+
+Building on my foundation in distributed storage, disaggregated memory, and request scheduling, my current research targets knowledge-grounded, multimodal compound AI workflows:
+- **Distributed Vector Search:** Curbing query amplification and load skew over large knowledge bases.
+- **LLM Workflow Serving:** SLO- and KV-aware scheduling across multi-stage reasoning calls.
+- **Multimodal Generation:** Compute- and memory-efficient training and serving for visual/speech DiTs.
+
+Looking ahead, I aim to unify retrieval, reasoning, and multimodal generation into a cohesive infrastructure under shared resources and end-to-end SLOs.
 
 ## Publications
 
