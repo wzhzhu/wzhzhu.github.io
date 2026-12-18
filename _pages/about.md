@@ -10,7 +10,7 @@ redirect_from:
 I am a postdoctoral fellow at the University of Science and Technology of China (USTC), where I received my Ph.D. in 2025 advised by Prof. Yinlong Xu and Prof. Yongkun Li. I build scalable, resource-efficient systems for data-intensive and AI workloads, with work appearing in *OSDI*, *ATC*, *FAST*, *SIGMETRICS*, *ICDE*, *ICPP*, *ICS*, and *SRDS*.
 
 Building on my foundation in distributed storage, disaggregated memory, and request scheduling, my current research targets knowledge-grounded, multimodal compound AI workflows:
-- **Vector Search:** Multi-machine scalability with high recall and low latency.
+- **Distributed Vector Search:** Multi-machine scalability with high recall and low latency.
 - **LLM Workflow Serving:** High throughput and timely goodput under workflow SLOs.
 - **Multimodal Generation:** Memory-efficient training and fast inference for DiTs.
 
